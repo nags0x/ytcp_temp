@@ -1,0 +1,6 @@
+{
+  "type": "module",
+  "dependencies": {
+    "@fails-components/webtransport": "^1.4.4"
+  }
+}
